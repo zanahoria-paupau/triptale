@@ -1,0 +1,15 @@
+name = "triptale"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+[[durable_objects.bindings]]
+name = "SALA"
+class_name = "Sala"
+
+[[durable_objects.bindings]]
+name = "LIMITE"
+class_name = "Limite"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Sala", "Limite"]
